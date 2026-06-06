@@ -3,14 +3,15 @@ import React, { useState } from 'react'
 const Login = () => {
     const submitHandler =(e)=>{
 e.preventDefault();
-console.log("hello");
+SetEmail("")
+SetPassword("")
  }
  const [email,SetEmail]= useState('')
  const [password,SetPassword]= useState('')
   return (
     <div>
     <div className='h-screen w-screen bg-gray-800 text-2xl text-white flex  flex-col justify-center items-center'>
-             <h1 className='text-4xl font-bold font-stretch-100%'> WELCOME!!!</h1>
+             <h1 className='text-4xl font-bold font-stretch-100% m-5'> WELCOME!!!</h1>
       <div className='h-80  w-106 bg-white rounded-2xl  text-black px-2 py-4 flex flex-col justify-center text-center '>
 <h1 className='font-bold text-4xl text-gray-800'>Login</h1>
 <form onSubmit={(e)=>{
