@@ -6,7 +6,7 @@ import AllTask from '../component/AllTask';
 
 const AdminDashboard = () => {
   return (
-    <div className='bg-black text-white h-screen w-screen justify-center items-center overflow-auto '>
+    <div className='bg-black text-white h-screen w-screen justify-center items-centern overflow-auto  '>
        
       <Header/>
        <Createtask/>

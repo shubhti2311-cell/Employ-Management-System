@@ -23,7 +23,7 @@ const [Date, setDate] = useState('')
     <div>
       <form onSubmit={(e)=>{
         submitHandler(e)
-      }} className='bg-gray-900 h-100 w-320 mx-30 mt-5 rounded-2xl text-white p-5 flex justify-between gap-5 '>
+      }} className='bg-gray-900 h-100 w-320 mx-30 mt-5 rounded-2xl text-white p-5 flex justify-between gap-5 overflow-auto'>
         <div>
         <div>
             <h2 className='text-x font-semibold px-1 '>Task Title</h2>
@@ -73,7 +73,7 @@ const [Date, setDate] = useState('')
               setDescription(e.target.value)      
                   }}
             name="" id="" className='h-60 w-120 mt-2 border-2 border-gray-400 text-xl font-normal'></textarea>
-            <button className='bg-green-800 mt-4 p-3 w-120 text-xl'>Create Task</button>
+            <button className='bg-green-800 mt-4 p-3 w-120 text-xl active:bg-gray-900 cursor-pointer'>Create Task</button>
         </div>
       </form>
     </div>

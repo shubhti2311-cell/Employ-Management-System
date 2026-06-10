@@ -5,15 +5,15 @@ import heroImg from './assets/hero.png'
 import Login from '../Auth/login'
 import EmployDashboar from '../dashboard/employDashboar'
 import AdminDashboard from '../dashboard/AdminDashboard'
-
+import TaskContext from '../context/TaskContext'
 function App() {
 
 
   return (
     <>
-     {/* <Login/> */}
-     {/* <EmployDashboar/> */}
-     <AdminDashboard/>
+      <Login/>
+      {/* {/* <EmployDashboar/>  */}
+     {/* <AdminDashboard/> */}
     </>
   )
 }
