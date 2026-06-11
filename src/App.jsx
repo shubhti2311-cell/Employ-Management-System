@@ -6,15 +6,36 @@ import Login from '../Auth/login'
 import EmployDashboar from '../dashboard/employDashboar'
 import AdminDashboard from '../dashboard/AdminDashboard'
 import TaskContext from '../context/TaskContext'
+import { getData, setData } from './LocalStorage'
+import { useEffect } from 'react'
 function App() {
+// useEffect(() => {
+//   // setData()
+//   getData()
+
+// })
+const [User, setUser] = useState('')
+const HandleLogin=(email,password)=>{
+   if(email=='admin@gmail.com'&& password=='123'){
+    setUser('admin');
+
+  }else if(email=='user@gmail.com'&& password=='123'){
+    setUser('user');
+
+  }else{
+    alert('Invalid Cradential')
+  }
+}
 
 
   return (
     <>
-      <Login/>
-      {/* {/* <EmployDashboar/>  */}
-     {/* <AdminDashboard/> */}
+    {!User ? <Login HandleLogin={HandleLogin}/>:''};
+    {User=='admin'? <AdminDashboard/>:''};
+    {User=='user'?<EmployDashboar/>:''}
+    
     </>
+    
   )
 }
 

@@ -1,8 +1,9 @@
 import React, { useState } from 'react'
 
-const Login = () => {
+const Login = ({HandleLogin}) => {
     const submitHandler =(e)=>{
 e.preventDefault();
+HandleLogin(email,password);
 SetEmail("")
 SetPassword("")
  }
@@ -22,12 +23,12 @@ SetPassword("")
     value={email}
     onChange={(e)=>{
  SetEmail(e.target.value);
-    }} required type="text" className='border-2 border-blue-300 py-2 rounded-3xl px-4 font-sans' placeholder='Enter Your Email'/>
+    }} required type="email" className='border-2 border-blue-300 py-2 rounded-3xl px-4 font-sans' placeholder='Enter Your Email'/>
     <input value={password}
     onChange={(e)=>{
     SetPassword(e.target.value)
     }}
-    required type="text" className='border-2 border-blue-300 m-5 rounded-3xl px-4 py-2 font-sans' placeholder='Enter Your Password' />
+    required type="password" className='border-2 border-blue-300 m-5 rounded-3xl px-4 py-2 font-sans' placeholder='Enter Your Password' />
   <button className='bg-gray-800 text-amber-50 w-80 py-2 rounded-3xl  cursor-pointer active:scale-95'>Log in</button>
 </form>
       </div>

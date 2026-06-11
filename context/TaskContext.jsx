@@ -3,7 +3,7 @@ export const TaskContext=createContext()
 const TaskProvider = ({children}) => {
   return (
 
-    <TaskContext.Provider>
+    <TaskContext.Provider value={"task"}>
       {children}
       </TaskContext.Provider>
   )

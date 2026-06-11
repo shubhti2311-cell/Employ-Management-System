@@ -5,7 +5,7 @@ import { createContext,useContext,useState } from 'react';
 
 const AuthProvider = (children) => {
   return (
-    <AuthContext.Provider>{Children}</AuthContext.Provider>
+    <AuthContext.Provider value={'task'}>{Children}</AuthContext.Provider>
   )
 }
 
