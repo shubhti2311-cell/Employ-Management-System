@@ -5,7 +5,7 @@ import Tasklist from '../component/Tasklist';
 
 const EmployDashboar = () => {
   return (
-    <div className='bg-black/85 h-screen w-screen text-gray-200'>
+    <div className='bg-black/85 h-screen w-screen text-gray-200 overflow-auto'>
       <div className='flex flex-row'>
         <div >
  <h2 className='text-3xl font-bold px-2 py-4'>Hello,</h2>
