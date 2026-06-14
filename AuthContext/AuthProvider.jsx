@@ -3,7 +3,7 @@ import { getData } from '../src/LocalStorage'
 
  export const AuthData= createContext()
 const AuthProvider = ({children}) => {
-    const [UserData, setUserData] = useState(null)
+    const [UserData, setUserData] = useState('')
     const Data=getData();
    useEffect(() => {
      const {employees,admin}=getData();
